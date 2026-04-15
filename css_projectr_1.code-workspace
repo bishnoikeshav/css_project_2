@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../css_projectr_1"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "css_projectr_1"
+	}
+}
